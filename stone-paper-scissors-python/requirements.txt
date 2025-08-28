@@ -1,0 +1,3 @@
+# Intentionally empty for GUI/CLI
+# Add optional web UI support:
+# streamlit
